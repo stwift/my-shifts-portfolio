@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" role="img" aria-labelledby="title description">
+  <title id="title">My Shifts storage and synchronization</title>
+  <desc id="description">Calendar and pay calculations write through a local repository. Android commits to SQLite and the browser commits to IndexedDB. A separate development path tests Firebase authentication, snapshots and conflicts.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#326b53"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="334" rx="16" fill="#f5f8f5" stroke="#b9cfc0"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#16372b">
+    <text x="28" y="35" font-size="16" font-weight="bold">PERSONAL CALENDAR</text>
+    <g fill="#fff" stroke="#8bb399" stroke-width="1.5">
+      <rect x="28" y="79" width="221" height="88" rx="8"/>
+      <rect x="302" y="79" width="230" height="88" rx="8"/>
+      <rect x="598" y="49" width="274" height="63" rx="8"/>
+      <rect x="598" y="135" width="274" height="63" rx="8"/>
+    </g>
+    <g stroke="#326b53" fill="none" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M249 123 H298"/>
+      <path d="M532 123 H564 V80 H594"/>
+      <path d="M532 123 H564 V166 H594"/>
+    </g>
+    <text x="46" y="113" font-size="20" font-weight="bold">Calendar and pay</text>
+    <text x="46" y="142" font-size="16">JavaScript domain model</text>
+    <text x="320" y="113" font-size="20" font-weight="bold">Local repository</text>
+    <text x="320" y="142" font-size="16">Revision check and save</text>
+    <text x="616" y="76" font-size="18" font-weight="bold">Android · SQLite</text>
+    <text x="616" y="97" font-size="15">Java bridge from WebView</text>
+    <text x="616" y="162" font-size="18" font-weight="bold">Browser · IndexedDB</text>
+    <text x="616" y="183" font-size="15">Device-local transaction</text>
+    <rect x="28" y="219" width="844" height="93" rx="8" fill="#e8efeb" stroke="#a2b6aa" stroke-dasharray="5 4"/>
+    <text x="46" y="249" font-size="16" font-weight="bold">CLOUD SYNC · SEPARATE TEST CONFIGURATION</text>
+    <text x="46" y="282" font-size="17">Verified account</text>
+    <path d="M185 276 h58" stroke="#326b53" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="261" y="282" font-size="17">Firestore snapshots</text>
+    <path d="M428 276 h57" stroke="#326b53" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="503" y="282" font-size="17">Version check and conflict resolution</text>
+  </g>
+</svg>
